@@ -6,7 +6,7 @@ data:
   # MinIO / object storage
   MINIO_ENDPOINT: obstorageapi.k8s.synthema.rid-intrasoft.eu
   MINIO_BUCKET_NAME: data-annotation
-  MINIO_SECURE: 'false'
+  MINIO_SECURE: 'true'
   # This ingestor instance's node/org name (prod: one ingestor per org)
   NODE_NAME: NODE1
   # Downstream services (in-cluster)
